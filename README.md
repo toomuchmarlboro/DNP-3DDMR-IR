@@ -22,6 +22,10 @@ The photos come from the public [DMR-IR database](https://visual.ic.uff.br/dmi/)
 - [Thesis presentation (Figma)](https://www.figma.com/deck/7ND55EKb13z5lUEg31ueJo): the whole project in slides
 - [Papers and articles consulted (Google Drive)](https://drive.google.com/drive/folders/1s-slTCYFqjQLBiQUScEUyAl3l1V3lPeR?usp=drive_link): the reading list behind the method
 
+**Who's working on this.** The project started as Faiz Akbar Parinduri's thesis. **Zifa ([@difa123](https://github.com/difa123)) now leads the
+research**, with Jessie contributing. Faiz will likely keep working on TherMAM-NeRF training (step 3).
+This repository is the handoff: everything from the thesis is here, cleaned up so the next phase can start from it.
+
 ---
 
 ## How to run it
@@ -86,6 +90,18 @@ All your results end up in `outputs/`.
 
 ---
 
+## What's next
+
+| # | Planned upgrade | Why it matters |
+|---|---|---|
+| 1 | **Our own patient data** from RSUD dr. Soetomo or RS Universitas Airlangga, Surabaya, with the help of Prof. Imam Susilo | Real, locally collected cases instead of relying only on DMR-IR. This data is collected under ethical clearance, so it **will not be open-sourced**. |
+| 2 | **Use the colour (RGB) images too**, not only the radiometric TIFFs | More information per photo, so the 3D breast mesh comes out more accurate |
+| 3 | **Capture with a FLIR A70 thermal camera** | Better, consistent photos under our control. Camera software: [CUI_GigEVision](https://github.com/toomuchmarlboro/CUI_GigEVision) |
+| 4 | **Train on two RTX 5090 GPUs** | Room for higher-resolution images and finer ray marching, for sharper 3D shapes and temperature maps |
+| 5 | **Replace the slow FEM simulation with a PINN** | A physics-informed neural network could make the tumour search much faster than running FEM over and over |
+
+---
+
 ## Want to change something?
 
 Read [docs/contributing.md](docs/contributing.md) first. It covers where everything is,
@@ -96,7 +112,8 @@ The method for each step is explained in [docs/](docs/).
 
 ## Questions or ideas?
 
-Happy to talk about the project: email me at [faizakbarparinduri@gmail.com](mailto:faizakbarparinduri@gmail.com).
+For questions about the thesis work, this handoff or TherMAM-NeRF, email Faiz at
+[faizakbarparinduri@gmail.com](mailto:faizakbarparinduri@gmail.com). For everything else in the ongoing research, talk to Zifa ([@difa123](https://github.com/difa123)).
 
 ## License
 
