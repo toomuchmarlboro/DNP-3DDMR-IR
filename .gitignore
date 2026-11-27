@@ -1,29 +1,27 @@
-# Oversized dataset artifacts (tracked via external storage if needed)
-data/raw/**/*.arrow
-
-# Local Python environment
+# Python environments
 .venv/
-
-# Large dataset and generated artifacts (keep externally, not in GitHub repo)
-data/*.csv
-data/raw/
-data/organized_by_patient_watershed/
-data/Automated_Edges/
-data/local/
-data/reconstruction_output/
-
-# Local experiment outputs
-outputs/
-
-# Generated mesh exports that are too large for GitHub
-TherMAM-NeRF/PINNpdeSolver/exported_stls/Patient_159_1mm.msh
-TherMAM-NeRF/PINNpdeSolver/exported_stls/Patient_159_2mm.msh
-
-# Python bytecode
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
-# Generated meshes and interactive plots (regenerate with run_cohort.py / stl_to_tet_mesh)
+# Editor settings (personal)
+.vscode/
+
+# Personal path overrides (copy config.local.example.yaml)
+config.local.yaml
+
+# Full dataset — download with: python scripts/get_data.py
+data/full/
+
+# Hugging Face download cache
+.cache/
+
+# Everything a run produces
+outputs/
+
+# Generated meshes and interactive plots (regenerate them, never commit)
 *.msh
-!TherMAM-NeRF/PINNpdeSolver/exported_stls/*_3mm.msh
 *.html
+
+# U-Net weights (600 MB) — downloaded from Hugging Face by scripts/get_data.py
+models/unet_fold_*.pth

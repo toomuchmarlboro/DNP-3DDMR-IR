@@ -1,0 +1,8 @@
+# Copy this file to config.local.yaml (gitignored) and edit only what you need.
+# Paths may use ~ for your home folder. Delete a line to use the default.
+
+# Where the dataset lives (default: <repo>/data/full, or <repo>/data/sample if that is missing)
+# data_dir: ~/datasets/dnp-3ddmr-ir
+
+# Where runs write results (default: <repo>/outputs)
+# output_dir: ~/dnp-outputs

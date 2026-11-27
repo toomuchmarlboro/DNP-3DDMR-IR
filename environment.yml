@@ -1,0 +1,32 @@
+# Stage 4 environment (FEM inverse bioheat) — FEniCSx is only installable via conda.
+#   conda env create -f environment.yml
+#   conda activate bioheat
+name: bioheat
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - fenics-dolfinx
+  - petsc4py
+  - mpi4py
+  - mpich
+  - pip
+  - pip:
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - pandas
+      - matplotlib==3.10.9
+      - seaborn==0.13.2
+      - plotly==6.8.0
+      - tifffile==2026.3.3
+      - pillow==12.2.0
+      - scikit-image==0.26.0
+      - trimesh==4.12.2
+      - gmsh==4.15.2
+      - tqdm==4.67.3
+      - pyyaml
+      - huggingface_hub
+      - ipykernel
+      # PyTorch: CPU build works; for GPU install the CUDA build matching your driver
+      # (see https://pytorch.org/get-started/locally/).
+      - torch
