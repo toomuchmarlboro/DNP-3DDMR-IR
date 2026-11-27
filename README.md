@@ -95,10 +95,11 @@ All your results end up in `outputs/`.
 | # | Planned upgrade | Why it matters |
 |---|---|---|
 | 1 | **Our own patient data** from RSUD dr. Soetomo or RS Universitas Airlangga, Surabaya, with the help of Prof. Imam Susilo | Real, locally collected cases instead of relying only on DMR-IR. This data is collected under ethical clearance, so it **will not be open-sourced**. |
-| 2 | **Use the colour (RGB) images too**, not only the radiometric TIFFs | More information per photo, so the 3D breast mesh comes out more accurate |
+| 2 | **Use the colour (RGB) images too**, not only the radiometric TIFFs | Thermal Cameras capture both white light image and radiometric TIFFs per capture, in that way we have more information per photo (such as shadows which indicates depth in white light pictures), so the 3D breast mesh comes out more accurate |
 | 3 | **Capture with a FLIR A70 thermal camera** | Better, consistent photos under our control. Camera software: [CUI_GigEVision](https://github.com/toomuchmarlboro/CUI_GigEVision) |
 | 4 | **Train on two RTX 5090 GPUs** | Room for higher-resolution images and finer ray marching, for sharper 3D shapes and temperature maps |
 | 5 | **Replace the slow FEM simulation with a PINN** | A physics-informed neural network could make the tumour search much faster than running FEM over and over |
+| 6 | **Diversify possible tumor lcoation and characteristics** | We shall no longer explain outputs as coordinates as if the user is also an engineer, but explain it like a doctor, use Prof. Imam's recommendation of tumor quadrant and tumor grading and staging (theres alot of those) |
 
 ---
 
