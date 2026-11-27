@@ -18,6 +18,10 @@ It does this in four steps:
 
 The photos come from the public [DMR-IR database](https://visual.ic.uff.br/dmi/).
 
+**Learn more**
+- [Thesis presentation (Figma)](https://www.figma.com/deck/7ND55EKb13z5lUEg31ueJo): the whole project in slides
+- [Papers and articles consulted (Google Drive)](https://drive.google.com/drive/folders/1s-slTCYFqjQLBiQUScEUyAl3l1V3lPeR?usp=drive_link): the reading list behind the method
+
 ---
 
 ## How to run it
@@ -89,3 +93,13 @@ how to point the code at your own folders, the few rules that keep the results c
 and how we use Git.
 
 The method for each step is explained in [docs/](docs/).
+
+## Questions or ideas?
+
+Happy to talk about the project: email me at [faizakbarparinduri@gmail.com](mailto:faizakbarparinduri@gmail.com).
+
+## License
+
+The code is open source under the [MIT License](LICENSE): you can use, change and share it freely,
+as long as you keep the copyright notice. The patient images belong to the
+[DMR-IR database](https://visual.ic.uff.br/dmi/) and follow its own terms. Please cite it if you use them.
