@@ -22,3 +22,8 @@ TherMAM-NeRF/PINNpdeSolver/exported_stls/Patient_159_2mm.msh
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Generated meshes and interactive plots (regenerate with run_cohort.py / stl_to_tet_mesh)
+*.msh
+!TherMAM-NeRF/PINNpdeSolver/exported_stls/*_3mm.msh
+*.html
